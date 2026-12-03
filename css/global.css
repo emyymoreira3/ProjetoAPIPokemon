@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F6FA;
+    color: #172554;
+}
+
+/* Menu de navegação */
+
+.cabecalho {
+    background-color: #172554;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo img {
+    width: 130px;
+    max-width: 100%;
+    display: block;
+}
+
+.menu ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.menu a:hover {
+    color: #FFCB05;
+}
+
+/* Apresentação do projeto */
+
+.apresentacao {
+    background-color: #E8F0FA;
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.sobreProjeto {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.sobreProjeto h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.sobreProjeto p {
+    font-size: 17px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Sobre a PokéAPI */
+
+.sobreApi {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.sobreApi h2,
+.tecnologias h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.sobreApi p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.sobreApi a {
+    display: inline-block;
+    background-color: #FFCB05;
+    color: #172554;
+    padding: 12px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Tecnologias */
+
+.tecnologias {
+    background-color: white;
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.tecnologias p {
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.cards h3 {
+    background-color: #E8F0FA;
+    padding: 20px;
+    border-bottom: 3px solid #FFCB05;
+    border-radius: 5px;
+    flex: 1 1 180px;
+}
+
+/* Rodapé */
+
+.rodape {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.rodape p {
+    font-size: 14px;
+    margin: 5px;
+}
+
+/* Responsividade */
+
+/* Tablets */
+
+@media (max-width: 768px) {
+
+    .cabecalho {
+        flex-direction: column;
+        padding: 15px 4%;
+    }
+
+    .logo img {
+        width: 115px;
+    }
+
+    .menu ul {
+        gap: 15px;
+    }
+
+    .apresentacao {
+        padding: 45px 6%;
+    }
+
+    .sobreProjeto h1 {
+        font-size: 30px;
+    }
+
+    .sobreProjeto p {
+        font-size: 16px;
+    }
+
+    .sobreApi,
+    .tecnologias {
+        padding: 40px 6%;
+    }
+
+    .sobreApi h2,
+    .tecnologias h2 {
+        font-size: 25px;
+    }
+
+    .cards h3 {
+        flex-basis: 40%;
+    }
+}
+
+/* Celulares */
+
+@media (max-width: 480px) {
+
+    .cabecalho {
+        padding: 12px 5%;
+        gap: 12px;
+    }
+
+    .logo img {
+        width: 100px;
+    }
+
+    .menu ul {
+        gap: 10px 14px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .apresentacao {
+        padding: 35px 5%;
+    }
+
+    .sobreProjeto h1 {
+        font-size: 25px;
+    }
+
+    .sobreProjeto p {
+        font-size: 14px;
+    }
+
+    .sobreApi,
+    .tecnologias {
+        padding: 35px 5%;
+    }
+
+    .sobreApi h2,
+    .tecnologias h2 {
+        font-size: 22px;
+    }
+
+    .sobreApi p,
+    .tecnologias p {
+        font-size: 14px;
+    }
+
+    .sobreApi a {
+        font-size: 14px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .cards h3 {
+        width: 100%;
+        flex: auto;
+        font-size: 15px;
+    }
+
+    .rodape {
+        padding: 18px 10px;
+    }
+
+    .rodape p {
+        font-size: 12px;
+    }
+}
