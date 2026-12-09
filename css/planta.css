@@ -1,0 +1,67 @@
+
+/* Cores e estilos exclusivos da página Planta. */
+
+.cabecalho {
+  background-color: #0aa65b;
+}
+
+/* Destaca Planta no menu. */
+.menu a[aria-current="page"] {
+  color: #ffcb05;
+}
+
+/* Fundo da página. */
+.corDeFundo {
+  background-color: #ffffff;
+}
+
+/* Cor do título. */
+.corDoTituloElemental {
+  color: #172554;
+}
+
+/* Borda verde das cartas. */
+.corDaBordaDaCarta {
+  border-color: #8bd66d;
+}
+
+/* Borda decorativa interna. */
+.corDaBordaDaCarta::before {
+  border-color: #8bd66d;
+}
+
+/* Fundo das cartas. */
+.corDeFundoDaCarta {
+  background: #ffffff;
+}
+
+/* Indicador de HP. */
+.corDoHP {
+  border-color: #8bd66d;
+  color: #172554;
+}
+
+/* Fundo da imagem. */
+.corDeFundoDaImagem {
+  background-color: #ffffff;
+}
+
+/* Mensagens de carregamento e erro. */
+.corDaBordaDaMensagem {
+  border-color: #8bd66d;
+}
+
+/* Rodapé verde. */
+.rodape {
+  background-color: #0aa65b;
+}
+
+/* Mantém o rodapé no final da página. */
+.pagina-elemental {
+  display: flex;
+  flex-direction: column;
+}
+
+.pagina-elemental main {
+  flex: 1;
+}

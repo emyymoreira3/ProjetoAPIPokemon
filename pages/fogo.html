@@ -1,16 +1,58 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <title>Teste PokéAPI</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#c94b34">
+  <title>PokéCards TCG | Fogo</title>
+
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/cards.css">
+  <link rel="stylesheet" href="../css/fogo.css">
 </head>
-<body>
-  <div id="cards-container"></div>
+
+<body class="pagina-elemental corDeFundo">
+
+  <header class="cabecalho">
+    <a href="../index.html" class="logo">
+      <img src="../img/imagemLogoPokemon.webp" alt="PokéCards TCG - Página inicial">
+    </a>
+
+    <nav class="menu" aria-label="Navegação principal">
+      <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a class="fogo" href="fogo.html" aria-current="page">Fogo</a></li>
+        <li><a class="agua" href="agua.html">Água</a></li>
+        <li><a class="pedra" href="pedra.html">Pedra</a></li>
+        <li><a class="planta" href="planta.html">Planta</a></li>
+        <li><a href="../equipe.html">Equipe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="elemental-intro">
+      <p class="eyebrow corDoTituloElemental">Coleção elemental</p>
+      <h1>Pokémon de Fogo</h1>
+      <p>Explore os Pokémon do tipo Fogo e seus atributos apresentados em cartas colecionáveis.</p>
+    </section>
+
+    <section class="colecao" aria-label="Cartas de Pokémon do tipo Fogo">
+      <div id="cards-container" class="cards-container" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>PokéCards TCG © 2026</p>
+    <p>Projeto Integrador - Desenvolvimento de Sistemas</p>
+    <p>Aliança Athena</p>
+  </footer>
 
   <script src="../js/api.js"></script>
   <script>
-  
     carregarCardsPorTipo("fire", "cards-container");
   </script>
+
 </body>
 </html>
