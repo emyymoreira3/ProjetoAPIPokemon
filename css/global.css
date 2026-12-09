@@ -10,7 +10,7 @@ body {
     color: #172554;
 }
 
-/* Menu de navegação */
+/* MENU DE NAVEGAÇÃO */
 
 .cabecalho {
     background-color: #172554;
@@ -18,8 +18,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 15px;
+    gap: 20px;
 }
 
 .logo img {
@@ -48,86 +47,88 @@ body {
     color: #FFCB05;
 }
 
-/* Apresentação da equipe */
+/* APRESENTAÇÃO DO PROJETO */
 
-.apresentacaoEquipe {
+.apresentacao {
     background-color: #E8F0FA;
-    padding: 50px 10%;
+    padding: 60px 10%;
     text-align: center;
 }
 
-.apresentacaoEquipe h1 {
+.sobreProjeto {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.sobreProjeto h1 {
     font-size: 36px;
     margin-bottom: 20px;
 }
 
-.apresentacaoEquipe p {
-    max-width: 800px;
-    margin: 0 auto 25px;
-    line-height: 1.6;
+.sobreProjeto p {
     font-size: 17px;
+    margin-bottom: 15px;
+    line-height: 1.6;
 }
 
-.apresentacaoEquipe img {
-    width: 100%;
-    max-width: 750px;
-    height: auto;
-    border-radius: 10px;
-}
+/* SOBRE A POKÉAPI */
 
-/* Integrantes */
-
-.integrantes {
-    padding: 50px 8%;
+.sobreApi {
+    padding: 50px 10%;
     text-align: center;
 }
 
-.integrantes h2 {
+.sobreApi h2,
+.tecnologias h2 {
     font-size: 28px;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
 }
 
-.listaIntegrantes {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
-}
-
-.cardIntegrante {
-    background-color: white;
-    width: 30%;
-    padding: 20px;
-    border-radius: 10px;
-    border-bottom: 4px solid #FFCB05;
-}
-
-.cardIntegrante img {
-    width: 110px;
-    height: 110px;
-    object-fit: cover;
-    border-radius: 50%;
+.sobreApi p {
+    line-height: 1.6;
     margin-bottom: 15px;
 }
 
-.cardIntegrante h3 {
-    font-size: 18px;
-    margin-bottom: 8px;
-    overflow-wrap: break-word;
+.sobreApi a {
+    display: inline-block;
+    background-color: #FFCB05;
+    color: #172554;
+    padding: 12px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
 }
 
-.cardIntegrante h4 {
-    color: #2A75BB;
-    font-size: 15px;
-    margin-bottom: 12px;
+/* TECNOLOGIAS */
+
+.tecnologias {
+    background-color: white;
+    padding: 50px 10%;
+    text-align: center;
 }
 
-.cardIntegrante p {
-    font-size: 14px;
-    line-height: 1.5;
+.tecnologias p {
+    line-height: 1.6;
+    margin-bottom: 25px;
 }
 
-/* Rodapé */
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.cards h3 {
+    background-color: #E8F0FA;
+    padding: 20px;
+    border-bottom: 3px solid #FFCB05;
+    border-radius: 5px;
+    flex: 1 1 180px;
+}
+
+/* RODAPÉ */
 
 .rodape {
     background-color: #172554;
@@ -141,8 +142,7 @@ body {
     margin: 5px;
 }
 
-/* Responsividade */
-/* Tablets */
+/* TABLETS */
 
 @media (max-width: 768px) {
 
@@ -159,37 +159,34 @@ body {
         gap: 15px;
     }
 
-    .apresentacaoEquipe {
-        padding: 40px 6%;
+    .apresentacao {
+        padding: 45px 6%;
     }
 
-    .apresentacaoEquipe h1 {
+    .sobreProjeto h1 {
         font-size: 30px;
     }
 
-    .apresentacaoEquipe p {
+    .sobreProjeto p {
         font-size: 16px;
     }
 
-    .apresentacaoEquipe img {
-        max-width: 100%;
+    .sobreApi,
+    .tecnologias {
+        padding: 40px 6%;
     }
 
-    .integrantes {
-        padding: 40px 5%;
-    }
-
-    .integrantes h2 {
+    .sobreApi h2,
+    .tecnologias h2 {
         font-size: 25px;
     }
 
-    .cardIntegrante {
-        width: 45%;
+    .cards h3 {
+        flex-basis: 40%;
     }
-
 }
 
-/* Celulares */
+/* CELULARES */
 
 @media (max-width: 480px) {
 
@@ -210,50 +207,45 @@ body {
         font-size: 14px;
     }
 
-    .apresentacaoEquipe {
+    .apresentacao {
         padding: 35px 5%;
     }
 
-    .apresentacaoEquipe h1 {
+    .sobreProjeto h1 {
         font-size: 25px;
     }
 
-    .apresentacaoEquipe p {
+    .sobreProjeto p {
         font-size: 14px;
     }
 
-    .integrantes {
+    .sobreApi,
+    .tecnologias {
         padding: 35px 5%;
     }
 
-    .integrantes h2 {
-        font-size: 23px;
+    .sobreApi h2,
+    .tecnologias h2 {
+        font-size: 22px;
     }
 
-    .listaIntegrantes {
-        gap: 20px;
-    }
-
-    .cardIntegrante {
-        width: 100%;
-        padding: 20px;
-    }
-
-    .cardIntegrante img {
-        width: 100px;
-        height: 100px;
-    }
-
-    .cardIntegrante h3 {
-        font-size: 17px;
-    }
-
-    .cardIntegrante h4 {
+    .sobreApi p,
+    .tecnologias p {
         font-size: 14px;
     }
 
-    .cardIntegrante p {
-        font-size: 13px;
+    .sobreApi a {
+        font-size: 14px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .cards h3 {
+        width: 100%;
+        flex: auto;
+        font-size: 15px;
     }
 
     .rodape {
@@ -263,5 +255,4 @@ body {
     .rodape p {
         font-size: 12px;
     }
-
 }
