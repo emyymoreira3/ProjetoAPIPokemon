@@ -1,0 +1,56 @@
+/* Paleta verde usada exclusivamente pela página de Pokémon do tipo Planta. */
+/* Fundo do cabeçalho da página Planta. */
+.cabecalho {
+  /* Cor principal do cabeçalho verde. */
+  background-color: #3b6d40;
+}
+
+/* Destaca o item correspondente à página Planta no menu. */
+.menu a[aria-current="page"] {
+  color: #a7d89a;
+}
+
+/* Define o fundo claro da coleção de Planta. */
+.corDeFundo {
+  background-color: #edf5e9;
+}
+
+/* Aplica verde aos títulos elementais. */
+.corDoTituloElemental {
+  color: #3c6c40;
+}
+
+/* Usa verde médio nas bordas principais das cartas. */
+.corDaBordaDaCarta {
+  border-color: #4c8051;
+}
+
+/* Reproduz a cor da borda na moldura decorativa interna. */
+.corDaBordaDaCarta::before {
+  border-color: #4c8051;
+}
+
+/* Define um fundo verde muito claro para o corpo das cartas. */
+.corDeFundoDaCarta {
+  background: #f8fcf6;
+}
+
+/* Colore o indicador de HP e seu texto. */
+.corDoHP {
+  border-color: #4c8051;
+  color: #3c6c40;
+}
+
+/* Define a área verde clara atrás da arte oficial. */
+.corDeFundoDaImagem {
+  background-color: #deedda;
+}
+
+/* Define a borda das mensagens de carregamento e estado. */
+.corDaBordaDaMensagem {
+  border-color: #4c8051;
+}
+
+.rodape{
+  background-color: #3b6d40;
+}

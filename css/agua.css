@@ -1,0 +1,56 @@
+/* Paleta azul usada exclusivamente pela página de Pokémon do tipo Água. */
+/* Fundo do cabeçalho da página Água. */
+.cabecalho {
+  /* Cor principal do cabeçalho azul. */
+  background-color: #1c5d8f;
+}
+
+/* Destaca o item correspondente à página Água no menu. */
+.menu a[aria-current="page"] {
+  color: #8fd3ff;
+}
+
+/* Define o fundo claro de todas as páginas desta paleta. */
+.corDeFundo {
+  background-color: #eaf5fc;
+}
+
+/* Aplica azul aos títulos elementais. */
+.corDoTituloElemental {
+  color: #236a9f;
+}
+
+/* Usa azul médio nas bordas principais das cartas. */
+.corDaBordaDaCarta {
+  border-color: #347eb5;
+}
+
+/* Reproduz a cor da borda na moldura decorativa interna. */
+.corDaBordaDaCarta::before {
+  border-color: #347eb5;
+}
+
+/* Define um fundo quase branco para o corpo das cartas. */
+.corDeFundoDaCarta {
+  background: #f7fbff;
+}
+
+/* Colore o indicador de HP e seu texto. */
+.corDoHP {
+  border-color: #347eb5;
+  color: #236a9f;
+}
+
+/* Define a área azul clara atrás da arte oficial. */
+.corDeFundoDaImagem {
+  background-color: #dcecf7;
+}
+
+/* Define a borda das mensagens de carregamento e estado. */
+.corDaBordaDaMensagem {
+  border-color: #347eb5;
+}
+
+.rodape{
+  background-color: #1c5d8f;
+}

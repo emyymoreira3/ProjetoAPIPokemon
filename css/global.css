@@ -1,0 +1,290 @@
+/* Reseta espaçamento padrão e calcula larguras incluindo bordas e preenchimento. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Define fonte, cores gerais e fundo padrão em todo o corpo da página. */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F6FA;
+    color: #172554;
+}
+
+/* Menu de navegação */
+
+/* Área azul escura que envolve a marca e os links de navegação. */
+.cabecalho {
+    background-color: #172554;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Tamanho responsável pelo logotipo exibido no cabeçalho. */
+.logo img {
+    width: 130px;
+    max-width: 100%;
+    display: block;
+}
+
+/* Organiza os links horizontalmente e permite quebra em telas menores. */
+.menu ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+/* Estilo padrão dos links do menu. */
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Realça cada link com a cor clara do elemento correspondente. */
+.menu a.fogo:hover {
+    color: #ff927a;
+}
+.menu a.agua:hover {
+    color: #8fd3ff;
+}
+.menu a.pedra:hover {
+    color: #d3b99a;
+}
+.menu a.planta:hover {
+    color: #a7d89a;
+}
+
+/* Apresentação do projeto */
+
+/* Destaca a seção inicial com fundo claro e espaçamento amplo. */
+.apresentacao {
+    background-color: #E8F0FA;
+    padding: 60px 10%;
+    text-align: center;
+}
+
+/* Limita a largura do texto para facilitar a leitura. */
+.sobreProjeto {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Título principal da apresentação. */
+.sobreProjeto h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* Espaçamento e legibilidade dos parágrafos introdutórios. */
+.sobreProjeto p {
+    font-size: 17px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Sobre a PokéAPI */
+
+/* Centraliza o conteúdo explicativo sobre a API. */
+.sobreApi {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+/* Padroniza o tamanho dos títulos das seções informativas. */
+.sobreApi h2,
+.tecnologias h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Melhora o espaçamento e a leitura dos textos da seção. */
+.sobreApi p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Botão amarelo de acesso ao site oficial da PokéAPI. */
+.sobreApi a {
+    display: inline-block;
+    background-color: #FFCB05;
+    color: #172554;
+    padding: 12px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Tecnologias */
+
+/* Fundo branco da seção que apresenta as ferramentas utilizadas. */
+.tecnologias {
+    background-color: white;
+    padding: 50px 10%;
+    text-align: center;
+}
+
+/* Define o espaçamento dos textos sobre tecnologias. */
+.tecnologias p {
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Distribui os cartões de tecnologia em uma linha responsiva. */
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Estiliza cada cartão com fundo claro e destaque inferior amarelo. */
+.cards h3 {
+    background-color: #E8F0FA;
+    padding: 20px;
+    border-bottom: 3px solid #FFCB05;
+    border-radius: 5px;
+    flex: 1 1 180px;
+}
+
+/* Rodapé */
+
+/* Área escura final da página com textos centralizados. */
+.rodape {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Define tamanho e espaçamento das linhas do rodapé. */
+.rodape p {
+    font-size: 14px;
+    margin: 5px;
+}
+
+/* Responsividade */
+
+/* Tablets */
+
+@media (max-width: 768px) {
+
+    .cabecalho {
+        flex-direction: column;
+        padding: 15px 4%;
+    }
+
+    .logo img {
+        width: 115px;
+    }
+
+    .menu ul {
+        gap: 15px;
+    }
+
+    .apresentacao {
+        padding: 45px 6%;
+    }
+
+    .sobreProjeto h1 {
+        font-size: 30px;
+    }
+
+    .sobreProjeto p {
+        font-size: 16px;
+    }
+
+    .sobreApi,
+    .tecnologias {
+        padding: 40px 6%;
+    }
+
+    .sobreApi h2,
+    .tecnologias h2 {
+        font-size: 25px;
+    }
+
+    .cards h3 {
+        flex-basis: 40%;
+    }
+}
+
+/* Celulares */
+
+@media (max-width: 480px) {
+
+    .cabecalho {
+        padding: 12px 5%;
+        gap: 12px;
+    }
+
+    .logo img {
+        width: 100px;
+    }
+
+    .menu ul {
+        gap: 10px 14px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .apresentacao {
+        padding: 35px 5%;
+    }
+
+    .sobreProjeto h1 {
+        font-size: 25px;
+    }
+
+    .sobreProjeto p {
+        font-size: 14px;
+    }
+
+    .sobreApi,
+    .tecnologias {
+        padding: 35px 5%;
+    }
+
+    .sobreApi h2,
+    .tecnologias h2 {
+        font-size: 22px;
+    }
+
+    .sobreApi p,
+    .tecnologias p {
+        font-size: 14px;
+    }
+
+    .sobreApi a {
+        font-size: 14px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .cards h3 {
+        width: 100%;
+        flex: auto;
+        font-size: 15px;
+    }
+
+    .rodape {
+        padding: 18px 10px;
+    }
+
+    .rodape p {
+        font-size: 12px;
+    }
+}

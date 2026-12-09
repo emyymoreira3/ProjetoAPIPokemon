@@ -1,0 +1,56 @@
+/* Paleta laranja e vermelha usada exclusivamente pela página de Fogo. */
+/* Fundo do cabeçalho da página Fogo. */
+.cabecalho {
+  /* Cor principal do cabeçalho vermelho-alaranjado. */
+  background-color: #a73520;
+}
+
+/* Destaca o item correspondente à página Fogo no menu. */
+.menu a[aria-current="page"] {
+  color: #ff927a;
+}
+
+/* Define o fundo claro da coleção de Fogo. */
+.corDeFundo {
+  background-color: #fff0e8;
+}
+
+/* Aplica vermelho escuro aos títulos elementais. */
+.corDoTituloElemental {
+  color: #b83d25;
+}
+
+/* Usa vermelho nas bordas principais das cartas. */
+.corDaBordaDaCarta {
+  border-color: #c94b34;
+}
+
+/* Reproduz a cor da borda na moldura decorativa interna. */
+.corDaBordaDaCarta::before {
+  border-color: #c94b34;
+}
+
+/* Define um fundo bege claro para o corpo das cartas. */
+.corDeFundoDaCarta {
+  background: #fff8f4;
+}
+
+/* Colore o indicador de HP e seu texto. */
+.corDoHP {
+  border-color: #c94b34;
+  color: #b83d25;
+}
+
+/* Define a área laranja clara atrás da arte oficial. */
+.corDeFundoDaImagem {
+  background-color: #f8e1d8;
+}
+
+/* Define a borda das mensagens de carregamento e estado. */
+.corDaBordaDaMensagem {
+  border-color: #c94b34;
+}
+
+.rodape{
+  background-color: #a73520;
+}

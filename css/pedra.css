@@ -1,0 +1,56 @@
+/* Paleta marrom usada exclusivamente pela página de Pokémon do tipo Pedra. */
+/* Fundo do cabeçalho da página Pedra. */
+.cabecalho {
+  /* Cor principal do cabeçalho marrom. */
+  background-color: #5e4d3d;
+}
+
+/* Destaca o item correspondente à página Pedra no menu. */
+.menu a[aria-current="page"] {
+  color: #d3b99a;
+}
+
+/* Define o fundo claro da coleção de Pedra. */
+.corDeFundo {
+  background-color: #f3eee6;
+}
+
+/* Aplica marrom aos títulos elementais. */
+.corDoTituloElemental {
+  color: #66533e;
+}
+
+/* Usa marrom médio nas bordas principais das cartas. */
+.corDaBordaDaCarta {
+  border-color: #76634f;
+}
+
+/* Reproduz a cor da borda na moldura decorativa interna. */
+.corDaBordaDaCarta::before {
+  border-color: #76634f;
+}
+
+/* Define um fundo bege claro para o corpo das cartas. */
+.corDeFundoDaCarta {
+  background: #fcfaf6;
+}
+
+/* Colore o indicador de HP e seu texto. */
+.corDoHP {
+  border-color: #76634f;
+  color: #66533e;
+}
+
+/* Define a área bege atrás da arte oficial. */
+.corDeFundoDaImagem {
+  background-color: #e8dfd1;
+}
+
+/* Define a borda das mensagens de carregamento e estado. */
+.corDaBordaDaMensagem {
+  border-color: #76634f;
+}
+
+.rodape{
+  background-color: #5e4d3d;
+}

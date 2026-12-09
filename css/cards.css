@@ -1,0 +1,248 @@
+/* Faz a página elemental ocupar ao menos toda a altura da tela. */
+.pagina-elemental {
+  min-height: 100vh;
+  background: #f4f6fa;
+}
+
+/* Centraliza e destaca o título e a descrição da coleção elemental. */
+.elemental-intro {
+  padding: 48px 6% 20px;
+  text-align: center;
+}
+
+/* Estilo pequeno acima do título para identificar o tipo de coleção. */
+.elemental-intro .eyebrow {
+  margin-bottom: 8px;
+  color: #526078;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* Título principal da página do elemento, com tamanho responsivo. */
+.elemental-intro h1 {
+  margin-bottom: 10px;
+  color: #172554;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+}
+
+/* Texto explicativo limitado para manter linhas confortáveis. */
+.elemental-intro > p:last-child {
+  max-width: 620px;
+  margin: 0 auto;
+  color: #526078;
+  line-height: 1.6;
+}
+
+/* Define a largura máxima da área que contém as cartas. */
+.colecao {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+  padding: 24px 0 64px;
+}
+
+/* Monta uma grade responsiva que centraliza todas as cartas. */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  align-items: start;
+  justify-items: center;
+  gap: 30px;
+}
+
+/* Aparência principal da carta colecionável. */
+.tcg-card {
+  position: relative;
+  display: flex;
+  width: min(100%, 320px);
+  min-height: 450px;
+  flex-direction: column;
+  padding: 13px;
+  overflow: hidden;
+  border: 3px double #526078;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 26px rgb(23 37 84 / 16%), inset 0 0 0 4px rgb(255 255 255 / 78%);
+  color: #20283a;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+/* Desenha uma moldura decorativa interna sobre a carta. */
+.tcg-card::before {
+  position: absolute;
+  z-index: 0;
+  inset: 5px;
+  border: 1px solid #526078;
+  border-radius: 13px;
+  opacity: 0.55;
+  content: "";
+  pointer-events: none;
+}
+
+/* Eleva a carta e intensifica a sombra ao passar o ponteiro. */
+.tcg-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 17px 30px rgb(23 37 84 / 22%), inset 0 0 0 4px rgb(255 255 255 / 78%);
+}
+
+/* Mantém cabeçalho, imagem, tipos e informações acima da moldura decorativa. */
+.card-header,
+.card-img,
+.card-types,
+.card-info {
+  position: relative;
+  z-index: 1;
+}
+
+/* Organiza nome do Pokémon e HP em lados opostos. */
+.card-header {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 4px 10px;
+  border-bottom: 1px solid rgb(32 40 58 / 20%);
+}
+
+/* Estiliza o nome do Pokémon no topo da carta. */
+.card-header h3 {
+  margin: 0;
+  color: #20283a;
+  font-size: clamp(0.88rem, 3vw, 1.02rem);
+  font-weight: 900;
+  letter-spacing: 0.025em;
+}
+
+/* Cria o indicador circular do valor de HP. */
+.card-hp {
+  flex: 0 0 auto;
+  padding: 5px 9px;
+  border: 1px solid #526078;
+  border-radius: 999px;
+  background: #fff;
+  color: #526078;
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+/* Moldura central destinada à arte oficial do Pokémon. */
+.card-img {
+  display: grid;
+  height: 245px;
+  place-items: center;
+  margin: 12px 0;
+  overflow: hidden;
+  border: 3px double rgb(45 55 72 / 45%);
+  border-radius: 5px;
+  background: #f4f6fa;
+}
+
+/* Ajusta a imagem sem distorcê-la e aplica sombra suave. */
+.card-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 7px 5px rgb(0 0 0 / 15%));
+}
+
+/* Centraliza as etiquetas de tipo abaixo da imagem. */
+.card-types {
+  display: flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 2px 0 8px;
+}
+
+/* Visual padrão das etiquetas de elementos dos Pokémon. */
+.badge {
+  min-width: 82px;
+  padding: 6px 12px;
+  border: 2px solid rgb(255 255 255 / 90%);
+  border-radius: 999px;
+  background: #526078;
+  box-shadow: 0 2px 5px rgb(0 0 0 / 18%);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* Cores específicas dos principais tipos usados nas páginas e cartas. */
+.badge.fire { background-color: #d9553f; }
+.badge.water { background-color: #438dca; }
+.badge.rock { background-color: #8a7355; }
+.badge.grass { background-color: #579653; }
+
+/* Área inferior com altura e peso do Pokémon. */
+.card-info {
+  margin: auto 0 1px;
+  padding: 10px 8px;
+  border: 1px solid rgb(45 55 72 / 25%);
+  border-radius: 5px;
+  background: rgb(255 255 255 / 82%);
+  color: #30394b;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* Mensagens de carregamento e erro ocupam a grade inteira. */
+.loading,
+/* Diferencia visualmente mensagens de erro. */
+.erro {
+  grid-column: 1 / -1;
+  width: 100%;
+  padding: 24px;
+  border: 2px solid #526078;
+  border-radius: 12px;
+  background: #fff;
+  color: #26334b;
+  font-weight: 700;
+  text-align: center;
+}
+
+.erro {
+  border-color: #b42318;
+  color: #b42318;
+}
+
+/* Mantém o rodapé das páginas elementais no fim da tela. */
+.pagina-elemental .rodape {
+  margin-top: auto;
+}
+
+@media (max-width: 600px) {
+  .elemental-intro {
+    padding: 36px 5% 14px;
+  }
+
+  .colecao {
+    width: min(420px, 90%);
+    padding-top: 20px;
+  }
+
+  .cards-container {
+    gap: 22px;
+  }
+
+  .tcg-card {
+    min-height: 430px;
+  }
+
+  .card-img {
+    height: 225px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tcg-card {
+    transition: none;
+  }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!-- Define português como idioma principal da página. -->
+<html lang="pt-BR">
+<head>
+  <!-- Configuração básica da página e área visível em celulares. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#76634f">
+  <title>PokéCards TCG | Pedra</title>
+  <!-- Estilos globais, das cartas e da identidade visual marrom. -->
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/cards.css">
+  <link rel="stylesheet" href="../css/pedra.css">
+</head>
+<body class="pagina-elemental corDeFundo">
+  <!-- Cabeçalho compartilhado e menu com a página atual marcada. -->
+  <header class="cabecalho">
+    <a href="../index.html" class="logo">
+      <img src="../img/imagemLogoPokemon.webp" alt="PokéCards TCG - Página inicial">
+    </a>
+    <nav class="menu" aria-label="Navegação principal">
+      <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a class="fogo" href="fogo.html">Fogo</a></li>
+        <li><a class="agua" href="agua.html">Água</a></li>
+        <li><a class="pedra" href="pedra.html" aria-current="page">Pedra</a></li>
+        <li><a class="planta" href="planta.html">Planta</a></li>
+        <li><a href="../equipe.html">Equipe</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Conteúdo principal com título e área dinâmica das cartas. -->
+  <main>
+    <section class="elemental-intro">
+      <p class="eyebrow corDoTituloElemental">Coleção elemental</p>
+      <h1>Pokémon de Pedra</h1>
+      <p>Explore os Pokémon do tipo Pedra e conheça seus atributos em cartas colecionáveis.</p>
+    </section>
+    <section class="colecao" aria-label="Cartas de Pokémon do tipo Pedra">
+      <div id="cards-container" class="cards-container" aria-live="polite"></div>
+    </section>
+  </main>
+  <!-- Rodapé institucional da coleção. -->
+  <footer class="rodape">
+  
+            <p>PokéCards TCG © 2026</p>
+            <p>Projeto Integrador - Desenvolvimento de Sistemas</p>
+            <p>Aliança Athena</p>
+</footer>
+  <!-- Funções da API e chamada que cria as cartas do tipo Pedra. -->
+  <script src="../js/api.js"></script>
+  <script>
+    // Solicita à PokéAPI os seis primeiros Pokémon do tipo Pedra.
+    carregarCardsPorTipo("rock", "cards-container");
+  </script>
+</body>
+</html>
