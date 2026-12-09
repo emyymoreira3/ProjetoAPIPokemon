@@ -10,7 +10,7 @@ body {
     color: #172554;
 }
 
-/* MENU DE NAVEGAÇÃO */
+/* Menu */
 
 .cabecalho {
     background-color: #172554;
@@ -19,7 +19,7 @@ body {
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 20px;
 }
 
 .logo img {
@@ -48,7 +48,7 @@ body {
     color: #FFCB05;
 }
 
-/* APRESENTAÇÃO DA EQUIPE */
+/* Apresentação da equipe */
 
 .apresentacaoEquipe {
     background-color: white;
@@ -57,7 +57,7 @@ body {
     max-width: 900px;
     margin: 50px auto;
     text-align: center;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /*Sombreamento do card*/
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
 }
 
 .apresentacaoEquipe h1 {
@@ -81,7 +81,7 @@ body {
 
 }
 
-/* INTEGRANTES */
+/* Integrantes */
 
 .integrantes {
     padding: 50px 8%;
@@ -133,7 +133,7 @@ body {
     line-height: 1.5;
 }
 
-/* RODAPÉ */
+/* Rodapé */
 
 .rodape {
     background-color: #172554;
@@ -147,11 +147,12 @@ body {
     margin: 5px;
 }
 
-/* 1. RESPONSIVIDADE PARA CELULARES */
+/* Responsividade */
 
+/* Celular */
 @media (max-width: 767px) {
 
-    /* MENU */
+    /* Menu */
 
     .cabecalho {
         flex-direction: column;
@@ -176,7 +177,7 @@ body {
         font-size: 14px;
     }
 
-    /* APRESENTAÇÃO DA EQUIPE */
+    /* Apresentação da equipe */
 
     .apresentacaoEquipe {
         width: 90%;
@@ -202,7 +203,7 @@ body {
         border-width: 4px;
     }
 
-    /* INTEGRANTES */
+    /* Integrantes */
 
     .integrantes {
         padding: 35px 5%;
@@ -243,7 +244,7 @@ body {
         line-height: 1.6;
     }
 
-    /* RODAPÉ */
+    /* Rodapé */
 
     .rodape {
         padding: 20px 15px;
@@ -256,11 +257,10 @@ body {
 
 }
 
-/* 2. RESPONSIVIDADE PARA TABLETS */
-
+/* Tablet */
 @media (min-width: 768px) and (max-width: 1024px) {
 
-    /* MENU */
+    /* Menu */
 
     .cabecalho {
         padding: 15px 4%;
@@ -278,7 +278,7 @@ body {
         font-size: 14px;
     }
 
-    /* APRESENTAÇÃO DA EQUIPE */
+    /* Apresentação da equipe */
 
     .apresentacaoEquipe {
         width: 90%;
@@ -300,7 +300,7 @@ body {
         max-width: 650px;
     }
 
-    /* INTEGRANTES */
+    /* Integrantes */
 
     .integrantes {
         padding: 40px 5%;
@@ -337,7 +337,7 @@ body {
         line-height: 1.5;
     }
 
-    /* RODAPÉ */
+    /* Rodapé */
 
     .rodape {
         padding: 20px;
@@ -345,11 +345,11 @@ body {
 
 }
 
-/* 3. RESPONSIVIDADE PARA COMPUTADORES */
+/* Computador */
 
 @media (min-width: 1025px) {
 
-    /* MENU */
+    /* Menu */
 
     .cabecalho {
         padding: 15px 5%;
@@ -367,7 +367,7 @@ body {
         font-size: 16px;
     }
 
-    /* APRESENTAÇÃO DA EQUIPE */
+    /* Apresentação da equipe */
 
     .apresentacaoEquipe {
         width: 90%;
@@ -390,7 +390,7 @@ body {
         height: auto;
     }
 
-    /* INTEGRANTES */
+    /* Integrantes */
 
     .integrantes {
         padding: 50px 8%;
@@ -427,7 +427,7 @@ body {
         line-height: 1.5;
     }
 
-    /* RODAPÉ */
+    /* Rodapé */
 
     .rodape {
         padding: 20px;

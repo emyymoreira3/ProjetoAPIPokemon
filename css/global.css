@@ -10,30 +10,30 @@ body {
     color: #172554;
 }
 
-/* MENU DE NAVEGAÇÃO */
+/* Menu */
 
 .cabecalho {
     background-color: #172554;
     padding: 15px 5%;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-between; /*Empurra o menu para o canto direito*/
     gap: 20px;
 }
 
 .logo img {
     width: 130px;
     max-width: 100%;
-    display: block;
+    display: block; /*Ocupa toda a largura disponível*/
 }
 
 .menu ul {
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-wrap: wrap;
+    flex-wrap: wrap; /*Permite a quebra do conteúdo em outra linha*/
     gap: 20px;
-    list-style: none;
+    list-style: none; /*Retira marcador padrão do menu (bolinha)*/
 }
 
 .menu a {
@@ -44,15 +44,15 @@ body {
 }
 
 .menu a:hover {
-    color: #FFCB05;
+    color: #FFCB05; /*Transição quando passa o mouse*/
 }
 
-/* APRESENTAÇÃO DO PROJETO */
+/* Apresentação do projeto PokéCards */
 
 .imagemPikachu {
     width: 500px;
     height: 330px;
-    object-fit: contain;
+    object-fit: contain; /*Ajusta para que a imagem caiba por completo*/
     border-radius: 12px;
     border: 6px solid #172554;
 
@@ -77,17 +77,17 @@ body {
 
 .sobreProjeto h1 {
     font-size: 36px;
-    margin-bottom: 20px;
+    margin-bottom: 20px; /*Espaçamento externo*/
 }
 
 .sobreProjeto p {
     font-size: 17px;
     margin-bottom: 15px;
-    line-height: 1.6;
+    line-height: 1.6; 
 }
 
 
-/* SOBRE A POKÉAPI */
+/* Sobre a PokéAPI */
 
 .sobreApi {
     background-color: white;
@@ -96,7 +96,7 @@ body {
     max-width: 900px;
     margin: 50px auto;
     text-align: center;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /*Sombreamento do card*/
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /*Sombreamento horizontal e vertical do card*/
 
 }
 
@@ -117,11 +117,11 @@ body {
     padding: 12px 20px;
     margin-top: 10px;
     border-radius: 5px;
-    text-decoration: none;
-    font-weight: bold;
+    text-decoration: none; /*Tira a linha azul do link*/
+    font-weight: bold; /*Negrito*/
 }
 
-/* TECNOLOGIAS */
+/* Tenologias */
 
 .tecnologias h2 {
     font-size: 28px;
@@ -129,8 +129,8 @@ body {
 }
 
 .tecnologias {
-     background-color: #FFFFFF;
-     padding: 50px 8%;
+    background-color: #FFFFFF;
+    padding: 50px 8%;
     text-align: center;
 }
 
@@ -156,7 +156,7 @@ body {
     flex: 1 1 180px;
 }
 
-/* RODAPÉ */
+/* Rodapé */
 
 .rodape {
     background-color: #172554;
@@ -170,11 +170,12 @@ body {
     margin: 5px;
 }
 
-/* RESPONSIVIDADE PARA CELULARES */
+/* Responsividade */
 
+/* Celular */
 @media (max-width: 767px) {
 
-    /* MENU */
+    /* Menu */
 
     .cabecalho {
         flex-direction: column;
@@ -199,7 +200,7 @@ body {
         font-size: 14px;
     }
 
-    /* APRESENTAÇÃO DO PROJETO */
+    /* Apresentação do projeto PokéCards */
 
     .apresentacao {
         flex-direction: column;
@@ -226,11 +227,10 @@ body {
         width: 100%;
         max-width: 400px;
         height: auto;
-        aspect-ratio: 3 / 2;
         object-fit: contain;
     }
 
-    /* SOBRE A POKÉAPI */
+    /* Sobre a PokéAPI */
 
     .sobreApi {
         width: 90%;
@@ -252,7 +252,7 @@ body {
         font-size: 14px;
     }
 
-    /* TECNOLOGIAS */
+    /* Tecnologias */
 
     .tecnologias {
         padding: 35px 5%;
@@ -280,7 +280,7 @@ body {
         font-size: 16px;
     }
 
-    /* RODAPÉ */
+    /* Rodapé */
 
     .rodape {
         padding: 20px 15px;
@@ -293,11 +293,10 @@ body {
 
 }
 
-/* RESPONSIVIDADE PARA TABLETS */
-
+/* Tablets */
 @media (min-width: 768px) and (max-width: 1024px) {
 
-    /* MENU */
+    /* Menu */
 
     .cabecalho {
         padding: 15px 4%;
@@ -315,7 +314,7 @@ body {
         font-size: 14px;
     }
 
-    /* APRESENTAÇÃO DO PROJETO */
+    /* Apresentação do projeto PokéCards */
 
     .apresentacao {
         padding: 45px 5%;
@@ -342,7 +341,7 @@ body {
         height: 280px;
     }
 
-    /* SOBRE A POKÉAPI */
+    /* Sobre a PokéAPI */
 
     .sobreApi {
         width: 90%;
@@ -358,7 +357,7 @@ body {
         font-size: 15px;
     }
 
-    /* TECNOLOGIAS */
+    /* Tecnologias */
 
     .tecnologias {
         padding: 40px 6%;
@@ -382,7 +381,7 @@ body {
         font-size: 16px;
     }
 
-    /* RODAPÉ */
+    /* Rodapé */
 
     .rodape {
         padding: 20px;
@@ -390,11 +389,10 @@ body {
 
 }
 
-/* RESPONSIVIDADE PARA COMPUTADORES */
-
+/* Computador */
 @media (min-width: 1025px) {
 
-    /* MENU */
+    /* Menu*/
 
     .cabecalho {
         padding: 15px 5%;
@@ -412,7 +410,7 @@ body {
         font-size: 16px;
     }
 
-    /* APRESENTAÇÃO DO PROJETO */
+    /* Apresentação projeto PokéCards */
 
     .apresentacao {
         padding: 60px 8%;
@@ -439,7 +437,7 @@ body {
         height: 330px;
     }
 
-    /* SOBRE A POKÉAPI */
+    /* Sobre a PokéAPI */
 
     .sobreApi {
         width: 90%;
@@ -456,7 +454,7 @@ body {
         font-size: 16px;
     }
 
-    /* TECNOLOGIAS */
+    /* Tecnologias */
 
     .tecnologias {
         padding: 50px 8%;
@@ -479,7 +477,7 @@ body {
         padding: 20px;
     }
 
-    /* RODAPÉ */
+    /* Rodapé */
 
     .rodape {
         padding: 20px;
