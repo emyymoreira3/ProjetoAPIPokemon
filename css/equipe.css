@@ -51,9 +51,13 @@ body {
 /* APRESENTAÇÃO DA EQUIPE */
 
 .apresentacaoEquipe {
-    background-color: #E8F0FA;
-    padding: 50px 10%;
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: 50px auto;
     text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /*Sombreamento do card*/
 }
 
 .apresentacaoEquipe h1 {
@@ -69,10 +73,12 @@ body {
 }
 
 .apresentacaoEquipe img {
-    width: 100%;
+    width: 55%;
     max-width: 750px;
     height: auto;
     border-radius: 10px;
+    border: 6px solid #172554;
+
 }
 
 /* INTEGRANTES */
@@ -141,85 +147,62 @@ body {
     margin: 5px;
 }
 
-/* TABLETS */
+/* 1. RESPONSIVIDADE PARA CELULARES */
 
-@media (max-width: 768px) {
+@media (max-width: 767px) {
+
+    /* MENU */
 
     .cabecalho {
         flex-direction: column;
-        padding: 15px 4%;
-    }
-
-    .logo img {
-        width: 115px;
-    }
-
-    .menu ul {
+        padding: 15px 5%;
         gap: 15px;
     }
 
-    .apresentacaoEquipe {
-        padding: 40px 6%;
-    }
-
-    .apresentacaoEquipe h1 {
-        font-size: 30px;
-    }
-
-    .apresentacaoEquipe p {
-        font-size: 16px;
-    }
-
-    .apresentacaoEquipe img {
-        max-width: 100%;
-    }
-
-    .integrantes {
-        padding: 40px 5%;
-    }
-
-    .integrantes h2 {
-        font-size: 25px;
-    }
-
-    .cardIntegrante {
-        width: 45%;
-    }
-
-}
-
-/* CELULARES */
-
-@media (max-width: 480px) {
-
-    .cabecalho {
-        padding: 12px 5%;
-        gap: 12px;
-    }
-
     .logo img {
-        width: 100px;
+        width: 110px;
+    }
+
+    .menu {
+        width: 100%;
     }
 
     .menu ul {
-        gap: 10px 14px;
+        justify-content: center;
+        gap: 12px 18px;
     }
 
     .menu a {
         font-size: 14px;
     }
 
+    /* APRESENTAÇÃO DA EQUIPE */
+
     .apresentacaoEquipe {
-        padding: 35px 5%;
+        width: 90%;
+        padding: 25px 20px;
+        margin: 30px auto;
     }
 
     .apresentacaoEquipe h1 {
-        font-size: 25px;
+        font-size: 26px;
+        margin-bottom: 15px;
     }
 
     .apresentacaoEquipe p {
-        font-size: 14px;
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 20px;
     }
+
+    .apresentacaoEquipe img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        border-width: 4px;
+    }
+
+    /* INTEGRANTES */
 
     .integrantes {
         padding: 35px 5%;
@@ -227,14 +210,18 @@ body {
 
     .integrantes h2 {
         font-size: 23px;
+        margin-bottom: 25px;
     }
 
     .listaIntegrantes {
+        flex-direction: column;
+        align-items: center;
         gap: 20px;
     }
 
     .cardIntegrante {
         width: 100%;
+        max-width: 400px;
         padding: 20px;
     }
 
@@ -252,15 +239,202 @@ body {
     }
 
     .cardIntegrante p {
-        font-size: 13px;
+        font-size: 14px;
+        line-height: 1.6;
     }
 
+    /* RODAPÉ */
+
     .rodape {
-        padding: 18px 10px;
+        padding: 20px 15px;
     }
 
     .rodape p {
         font-size: 12px;
+        line-height: 1.6;
+    }
+
+}
+
+/* 2. RESPONSIVIDADE PARA TABLETS */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    /* MENU */
+
+    .cabecalho {
+        padding: 15px 4%;
+    }
+
+    .logo img {
+        width: 110px;
+    }
+
+    .menu ul {
+        gap: 14px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    /* APRESENTAÇÃO DA EQUIPE */
+
+    .apresentacaoEquipe {
+        width: 90%;
+        max-width: 900px;
+        padding: 30px;
+        margin: 40px auto;
+    }
+
+    .apresentacaoEquipe h1 {
+        font-size: 30px;
+    }
+
+    .apresentacaoEquipe p {
+        font-size: 16px;
+    }
+
+    .apresentacaoEquipe img {
+        width: 75%;
+        max-width: 650px;
+    }
+
+    /* INTEGRANTES */
+
+    .integrantes {
+        padding: 40px 5%;
+    }
+
+    .integrantes h2 {
+        font-size: 26px;
+    }
+
+    .listaIntegrantes {
+        gap: 20px;
+    }
+
+    .cardIntegrante {
+        width: 45%;
+        padding: 20px;
+    }
+
+    .cardIntegrante img {
+        width: 105px;
+        height: 105px;
+    }
+
+    .cardIntegrante h3 {
+        font-size: 17px;
+    }
+
+    .cardIntegrante h4 {
+        font-size: 14px;
+    }
+
+    .cardIntegrante p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    /* RODAPÉ */
+
+    .rodape {
+        padding: 20px;
+    }
+
+}
+
+/* 3. RESPONSIVIDADE PARA COMPUTADORES */
+
+@media (min-width: 1025px) {
+
+    /* MENU */
+
+    .cabecalho {
+        padding: 15px 5%;
+    }
+
+    .logo img {
+        width: 130px;
+    }
+
+    .menu ul {
+        gap: 20px;
+    }
+
+    .menu a {
+        font-size: 16px;
+    }
+
+    /* APRESENTAÇÃO DA EQUIPE */
+
+    .apresentacaoEquipe {
+        width: 90%;
+        max-width: 900px;
+        padding: 35px;
+        margin: 50px auto;
+    }
+
+    .apresentacaoEquipe h1 {
+        font-size: 36px;
+    }
+
+    .apresentacaoEquipe p {
+        font-size: 17px;
+    }
+
+    .apresentacaoEquipe img {
+        width: 55%;
+        max-width: 750px;
+        height: auto;
+    }
+
+    /* INTEGRANTES */
+
+    .integrantes {
+        padding: 50px 8%;
+    }
+
+    .integrantes h2 {
+        font-size: 28px;
+    }
+
+    .listaIntegrantes {
+        gap: 25px;
+    }
+
+    .cardIntegrante {
+        width: 30%;
+        padding: 20px;
+    }
+
+    .cardIntegrante img {
+        width: 110px;
+        height: 110px;
+    }
+
+    .cardIntegrante h3 {
+        font-size: 18px;
+    }
+
+    .cardIntegrante h4 {
+        font-size: 15px;
+    }
+
+    .cardIntegrante p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    /* RODAPÉ */
+
+    .rodape {
+        padding: 20px;
+    }
+
+    .rodape p {
+        font-size: 14px;
     }
 
 }
