@@ -1,0 +1,440 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F6FA;
+    color: #172554;
+}
+
+/* Menu */
+
+.cabecalho {
+    background-color: #172554;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo img {
+    width: 130px;
+    max-width: 100%;
+    display: block;
+}
+
+.menu ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.menu a:hover {
+    color: #FFCB05;
+}
+
+/* Apresentação da equipe */
+
+.apresentacaoEquipe {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: 50px auto;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+}
+
+.apresentacaoEquipe h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.apresentacaoEquipe p {
+    max-width: 800px;
+    margin: 0 auto 25px;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+.apresentacaoEquipe img {
+    width: 55%;
+    max-width: 750px;
+    height: auto;
+    border-radius: 10px;
+    border: 6px solid #172554;
+
+}
+
+/* Integrantes */
+
+.integrantes {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.integrantes h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.listaIntegrantes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.cardIntegrante {
+    background-color: white;
+    width: 30%;
+    padding: 20px;
+    border-radius: 10px;
+    border-bottom: 4px solid #FFCB05;
+}
+
+.cardIntegrante img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.cardIntegrante h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    overflow-wrap: break-word;
+}
+
+.cardIntegrante h4 {
+    color: #2A75BB;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.cardIntegrante p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Rodapé */
+
+.rodape {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.rodape p {
+    font-size: 14px;
+    margin: 5px;
+}
+
+/* Responsividade */
+
+/* Celular */
+@media (max-width: 767px) {
+
+    /* Menu */
+
+    .cabecalho {
+        flex-direction: column;
+        padding: 15px 5%;
+        gap: 15px;
+    }
+
+    .logo img {
+        width: 110px;
+    }
+
+    .menu {
+        width: 100%;
+    }
+
+    .menu ul {
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    /* Apresentação da equipe */
+
+    .apresentacaoEquipe {
+        width: 90%;
+        padding: 25px 20px;
+        margin: 30px auto;
+    }
+
+    .apresentacaoEquipe h1 {
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+
+    .apresentacaoEquipe p {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .apresentacaoEquipe img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        border-width: 4px;
+    }
+
+    /* Integrantes */
+
+    .integrantes {
+        padding: 35px 5%;
+    }
+
+    .integrantes h2 {
+        font-size: 23px;
+        margin-bottom: 25px;
+    }
+
+    .listaIntegrantes {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .cardIntegrante {
+        width: 100%;
+        max-width: 400px;
+        padding: 20px;
+    }
+
+    .cardIntegrante img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .cardIntegrante h3 {
+        font-size: 17px;
+    }
+
+    .cardIntegrante h4 {
+        font-size: 14px;
+    }
+
+    .cardIntegrante p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    /* Rodapé */
+
+    .rodape {
+        padding: 20px 15px;
+    }
+
+    .rodape p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    /* Menu */
+
+    .cabecalho {
+        padding: 15px 4%;
+    }
+
+    .logo img {
+        width: 110px;
+    }
+
+    .menu ul {
+        gap: 14px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    /* Apresentação da equipe */
+
+    .apresentacaoEquipe {
+        width: 90%;
+        max-width: 900px;
+        padding: 30px;
+        margin: 40px auto;
+    }
+
+    .apresentacaoEquipe h1 {
+        font-size: 30px;
+    }
+
+    .apresentacaoEquipe p {
+        font-size: 16px;
+    }
+
+    .apresentacaoEquipe img {
+        width: 75%;
+        max-width: 650px;
+    }
+
+    /* Integrantes */
+
+    .integrantes {
+        padding: 40px 5%;
+    }
+
+    .integrantes h2 {
+        font-size: 26px;
+    }
+
+    .listaIntegrantes {
+        gap: 20px;
+    }
+
+    .cardIntegrante {
+        width: 45%;
+        padding: 20px;
+    }
+
+    .cardIntegrante img {
+        width: 105px;
+        height: 105px;
+    }
+
+    .cardIntegrante h3 {
+        font-size: 17px;
+    }
+
+    .cardIntegrante h4 {
+        font-size: 14px;
+    }
+
+    .cardIntegrante p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    /* Rodapé */
+
+    .rodape {
+        padding: 20px;
+    }
+
+}
+
+/* Computador */
+
+@media (min-width: 1025px) {
+
+    /* Menu */
+
+    .cabecalho {
+        padding: 15px 5%;
+    }
+
+    .logo img {
+        width: 130px;
+    }
+
+    .menu ul {
+        gap: 20px;
+    }
+
+    .menu a {
+        font-size: 16px;
+    }
+
+    /* Apresentação da equipe */
+
+    .apresentacaoEquipe {
+        width: 90%;
+        max-width: 900px;
+        padding: 35px;
+        margin: 50px auto;
+    }
+
+    .apresentacaoEquipe h1 {
+        font-size: 36px;
+    }
+
+    .apresentacaoEquipe p {
+        font-size: 17px;
+    }
+
+    .apresentacaoEquipe img {
+        width: 55%;
+        max-width: 750px;
+        height: auto;
+    }
+
+    /* Integrantes */
+
+    .integrantes {
+        padding: 50px 8%;
+    }
+
+    .integrantes h2 {
+        font-size: 28px;
+    }
+
+    .listaIntegrantes {
+        gap: 25px;
+    }
+
+    .cardIntegrante {
+        width: 30%;
+        padding: 20px;
+    }
+
+    .cardIntegrante img {
+        width: 110px;
+        height: 110px;
+    }
+
+    .cardIntegrante h3 {
+        font-size: 18px;
+    }
+
+    .cardIntegrante h4 {
+        font-size: 15px;
+    }
+
+    .cardIntegrante p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    /* Rodapé */
+
+    .rodape {
+        padding: 20px;
+    }
+
+    .rodape p {
+        font-size: 14px;
+    }
+
+}
