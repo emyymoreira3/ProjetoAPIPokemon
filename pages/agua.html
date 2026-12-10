@@ -22,7 +22,6 @@
       <ul>
         <li><a href="../index.html">Início</a></li>
         <li><a class="fogo" href="fogo.html">Fogo</a></li>
-        <!-- aria-current="page" marca a página atual no menu -->
         <li><a class="agua" href="agua.html" aria-current="page">Água</a></li>
         <li><a class="pedra" href="pedra.html">Pedra</a></li>
         <li><a class="planta" href="planta.html">Planta</a></li>
@@ -37,8 +36,9 @@
       <h1>Pokémon de Água</h1>
       <p>Explore os Pokémon do tipo Água e descubra seus atributos em cartas colecionáveis.</p>
     </section>
-    <section class="colecao">
-      <div id="cards-container" class="cards-container"></div>
+    <section class="colecao" aria-label="Cartas de Pokémon do tipo Água">
+      <button id="sortear-pokemon" class="botao-sorteio" type="button">Sortear novos Pokémon</button>
+      <div id="cards-container" class="cards-container" aria-live="polite"></div>
     </section>
   </main>
   <!-- Rodapé institucional da coleção. -->
@@ -53,6 +53,9 @@
   <script>
     // Solicita à PokéAPI os seis primeiros Pokémon do tipo Água.
     carregarCardsPorTipo("water", "cards-container");
+    document.getElementById("sortear-pokemon").addEventListener("click", (evento) => {
+      sortearCardsPorTipo("water", "cards-container", evento.currentTarget);
+    });
   </script>
 </body>
 </html>

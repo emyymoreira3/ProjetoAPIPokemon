@@ -36,6 +36,36 @@
   padding: 24px 0 64px;
 }
 
+/* Destaca a ação que sorteia uma nova seleção de Pokémon. */
+.botao-sorteio {
+  display: block;
+  margin: 0 auto 24px;
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 999px;
+  background: #26334b;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.botao-sorteio:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: #172554;
+}
+
+.botao-sorteio:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.botao-sorteio:focus-visible {
+  outline: 3px solid #438dca;
+  outline-offset: 3px;
+}
+
 /* Monta uma grade responsiva que centraliza todas as cartas. */
 .cards-container {
   display: grid;
@@ -63,16 +93,6 @@
 }
 
 /* Desenha uma moldura decorativa interna sobre a carta. */
-.tcg-card::before {
-  position: absolute;
-  z-index: 0;
-  inset: 5px;
-  border: 1px solid #526078;
-  border-radius: 13px;
-  opacity: 0.55;
-  content: "";
-  pointer-events: none;
-}
 
 /* Eleva a carta e intensifica a sombra ao passar o ponteiro. */
 .tcg-card:hover {

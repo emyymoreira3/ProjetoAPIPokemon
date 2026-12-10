@@ -37,6 +37,7 @@
       <p>Explore os Pokémon do tipo Fogo e seus atributos apresentados em cartas colecionáveis.</p>
     </section>
     <section class="colecao" aria-label="Cartas de Pokémon do tipo Fogo">
+      <button id="sortear-pokemon" class="botao-sorteio" type="button">Sortear novos Pokémon</button>
       <div id="cards-container" class="cards-container" aria-live="polite"></div>
     </section>
   </main>
@@ -52,6 +53,9 @@
   <script>
     // Solicita à PokéAPI os seis primeiros Pokémon do tipo Fogo.
     carregarCardsPorTipo("fire", "cards-container");
+    document.getElementById("sortear-pokemon").addEventListener("click", (evento) => {
+      sortearCardsPorTipo("fire", "cards-container", evento.currentTarget);
+    });
   </script>
 </body>
 </html>

@@ -27,7 +27,7 @@ async function criarHtmlCardPokemon(p) {
     .join("");
 
   return `
-<article class="tcg-card corDaBordaDaCarta corDeFundoDaCarta">
+<article class="tcg-card corDaBordaDaCarta corDeFundoDaCarta" data-pokemon-name="${p.name}">
 <header class="card-header">
   <h3>#${p.id} ${p.name.toUpperCase()}</h3>
   <span class="card-hp corDoHP">HP ${hp}</span>
@@ -55,7 +55,7 @@ async function carregarCardsPorTipo(tipo, idContainer) {
     // Converte a resposta do tipo para dados utilizáveis.
     const dadosTipo = await resTipo.json();
     // Seleciona somente os seis primeiros resultados da lista do tipo.
-    const seisPrimeiros = dadosTipo.pokemon.slice(0, 6);
+    const seisPrimeiros = dadosTipo.pokemon.slice(0, 102500);
     // Cria uma requisição individual para obter os detalhes de cada Pokémon.
     const promessas = seisPrimeiros.map(async (item) => {
       const resDetalhes = await fetch(item.pokemon.url);
@@ -77,6 +77,68 @@ async function carregarCardsPorTipo(tipo, idContainer) {
     // Substitui as cartas por uma mensagem amigável em caso de falha geral.
     container.innerHTML =
       '<div class="erro corDaBordaDaMensagem">Falha ao conectar com os servidores da PokéAPI.</div>';
+  }
+}
+
+// Sorteia até seis Pokémon distintos da coleção do tipo informado.
+async function sortearCardsPorTipo(tipo, idContainer, botao) {
+  const container = document.getElementById(idContainer);
+  const textoOriginal = botao.textContent;
+  const nomesExibidos =  Set(
+    Array.from(container.querySelectorAll(".tcg-card"), (card) => card.dataset.pokemonName)
+  );
+  botao.disabled = true;
+  botao.textContent = "Sorteando...";
+  container.innerHTML =
+    '<div class="loading corDaBordaDaMensagem">Sorteando Pokémon...</div>';
+
+  try {
+    const resTipo = await fetch(
+      `https://pokeapi.co/api/v2/type/${encodeURIComponent(tipo)}/`
+    );
+    if (!resTipo.ok) {
+      return Error(`Erro ao buscar tipo (${resTipo.status})`);
+    }
+
+    const dadosTipo = await resTipo.json();
+    const pokemonsDisponiveis = dadosTipo.pokemon.map((item) => item.pokemon);
+    const alternativas = pokemonsDisponiveis.filter(
+      (pokemon) => !nomesExibidos.has(pokemon.name)
+    );
+    const poolSorteio =
+      alternativas.length >= 6 ? alternativas : pokemonsDisponiveis;
+
+    for (let i = poolSorteio.length - 1; i > 0; i -= 1) {
+      const indiceAleatorio = Math.floor(Math.random() * (i + 1));
+      [poolSorteio[i], poolSorteio[indiceAleatorio]] = [
+        poolSorteio[indiceAleatorio],
+        poolSorteio[i],
+      ];
+    }
+
+    const selecionados = poolSorteio.slice(0, 6);
+    if (selecionados.length === 0) {
+      throw new Error(`Nenhum Pokémon encontrado para o tipo ${tipo}`);
+    }
+
+    const pokemons = await Promise.all(
+      selecionados.map(async (pokemon) => {
+        const resDetalhes = await fetch(pokemon.url);
+        if (!resDetalhes.ok) {
+          throw new Error(`Erro ao buscar Pokémon (${resDetalhes.status})`);
+        }
+        return resDetalhes.json();
+      })
+    );
+    const cartas = await Promise.all(pokemons.map(criarHtmlCardPokemon));
+    container.innerHTML = cartas.join("");
+  } catch (erro) {
+    console.error("Erro ao sortear Pokémon:", erro);
+    container.innerHTML =
+      '<div class="erro corDaBordaDaMensagem">Falha ao sortear Pokémon. Tente novamente.</div>';
+  } finally {
+    botao.disabled = false;
+    botao.textContent = textoOriginal;
   }
 }
 
