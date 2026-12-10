@@ -55,7 +55,7 @@ async function carregarCardsPorTipo(tipo, idContainer) {
     // Converte a resposta do tipo para dados utilizáveis.
     const dadosTipo = await resTipo.json();
     // Seleciona somente os seis primeiros resultados da lista do tipo.
-    const seisPrimeiros = dadosTipo.pokemon.slice(0, 102500);
+    const seisPrimeiros = dadosTipo.pokemon.slice(0, 6);
     // Cria uma requisição individual para obter os detalhes de cada Pokémon.
     const promessas = seisPrimeiros.map(async (item) => {
       const resDetalhes = await fetch(item.pokemon.url);
