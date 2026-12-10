@@ -27,14 +27,6 @@
   font-size: clamp(2rem, 5vw, 3.2rem);
 }
 
-/* Texto explicativo limitado para manter linhas confortáveis. */
-.elemental-intro > p:last-child {
-  max-width: 620px;
-  margin: 0 auto;
-  color: #526078;
-  line-height: 1.6;
-}
-
 /* Define a largura máxima da área que contém as cartas. */
 .colecao {
   width: min(1120px, 92%);
@@ -68,17 +60,6 @@
   transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
-/* Desenha uma moldura decorativa interna sobre a carta. */
-.tcg-card::before {
-  position: absolute;
-  z-index: 0;
-  inset: 5px;
-  border: 1px solid #526078;
-  border-radius: 13px;
-  opacity: 0.55;
-  content: "";
-  pointer-events: none;
-}
 
 /* Eleva a carta e intensifica a sombra ao passar o ponteiro. */
 .tcg-card:hover {

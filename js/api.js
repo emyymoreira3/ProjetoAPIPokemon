@@ -14,7 +14,7 @@ function extrairPokemonHp(data) {
 
 // Monta a estrutura visual das cartas de Pokémon.
 function criarHtmlCardPokemon(p) {
-  const img = p.sprites.other["official-artwork"].front_default;
+  const img = p.sprites.other["official-artwork"].front_default; // Imagem oficial do Pokémon
   const altura = (p.height / 10).toFixed(1);
   const peso = (p.weight / 10).toFixed(1);
   const hp = extrairPokemonHp(p);
@@ -59,11 +59,11 @@ async function carregarCardsPorTipo(tipo, idContainer) {
   try {
     // Busca os Pokémon do tipo informado.
     const resTipo = await fetch(
-      `https://pokeapi.co/api/v2/type/${encodeURIComponent(tipo)}/`
+      `https://pokeapi.co/api/v2/type/${(tipo)}/`
     );
 
     if (!resTipo.ok) {
-      throw new Error(`Erro ao buscar tipo (${resTipo.status})`);
+      return Error(`Erro ao buscar tipo (${resTipo.status})`);
     }
 
     const dadosTipo = await resTipo.json();
@@ -76,7 +76,7 @@ async function carregarCardsPorTipo(tipo, idContainer) {
       const resDetalhes = await fetch(item.pokemon.url);
 
       if (!resDetalhes.ok) {
-        throw new Error(`Erro ao buscar Pokémon (${resDetalhes.status})`);
+        return Error(`Erro ao buscar Pokémon (${resDetalhes.status})`);
       }
 
       return resDetalhes.json();
