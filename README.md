@@ -1,4 +1,5 @@
-Regras de Negócio
+Regras de Negócio:
+
 A PokéAPI será a única fonte de dados.
 Cada página temática deverá conter no mínimo seis Pokémon.
 Os dados e as imagens deverão corresponder às informações retornadas pela API.
