@@ -27,13 +27,7 @@
   font-size: clamp(2rem, 5vw, 3.2rem);
 }
 
-/* Texto explicativo limitado para manter linhas confortáveis. */
-.elemental-intro > p:last-child {
-  max-width: 620px;
-  margin: 0 auto;
-  color: #526078;
-  line-height: 1.6;
-}
+
 
 /* Define a largura máxima da área que contém as cartas. */
 .colecao {
@@ -197,7 +191,6 @@
 .loading,
 /* Diferencia visualmente mensagens de erro. */
 .erro {
-  grid-column: 1 / -1;
   width: 100%;
   padding: 24px;
   border: 2px solid #526078;
