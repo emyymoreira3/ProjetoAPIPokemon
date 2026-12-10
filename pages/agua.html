@@ -39,6 +39,7 @@
     </section>
 
     <section class="colecao" aria-label="Cartas de Pokémon do tipo Água">
+       <button id="sortear-pokemon" class="botao-sorteio" type="button">Sortear novos Pokémon</button>
       <div id="cards-container" class="cards-container" aria-live="polite"></div>
     </section>
   </main>
@@ -52,6 +53,9 @@
   <script src="../js/api.js"></script>
   <script>
     carregarCardsPorTipo("water", "cards-container");
+    document.getElementById("sortear-pokemon").addEventListener("click", (evento) => {
+      sortearCardsPorTipo("water", "cards-container", evento.currentTarget);
+    });
   </script>
 
 </body>
