@@ -1,0 +1,45 @@
+
+.cabecalho {
+  background-color: #a73520;
+}
+
+.menu a[aria-current="page"] {
+  color: #ff927a;
+}
+
+.corDeFundo {
+  background-color: #fff0e8;
+}
+
+.corDoTituloElemental {
+  color: #b83d25;
+}
+
+.corDaBordaDaCarta {
+  border-color: #c94b34;
+}
+
+.corDaBordaDaCarta::before {
+  border-color: #c94b34;
+}
+
+.corDeFundoDaCarta {
+  background: #fff8f4;
+}
+
+.corDoHP {
+  border-color: #c94b34;
+  color: #b83d25;
+}
+
+.corDeFundoDaImagem {
+  background-color: #f8e1d8;
+}
+
+.corDaBordaDaMensagem {
+  border-color: #c94b34;
+}
+
+.rodape {
+  background-color: #a73520;
+}
